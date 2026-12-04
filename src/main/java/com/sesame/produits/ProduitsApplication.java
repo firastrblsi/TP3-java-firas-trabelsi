@@ -1,13 +1,13 @@
-package com.tp3.tp3;
+package com.sesame.produits;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Tp3Application {
+public class ProduitsApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(Tp3Application.class, args);
+		SpringApplication.run(ProduitsApplication.class, args);
 	}
 
 }
